@@ -41,6 +41,8 @@ class MainActivity : AppCompatActivity() {
 
         // Schedule periodic 6-hour background sync for Up Next Widget
         com.shalenmathew.movieflix.core.background.UpNextWidgetWorker.schedulePeriodicSync(this)
+        // Schedule periodic 6-hour background sync for Trending Widget
+        com.shalenmathew.movieflix.core.background.TrendingWidgetWorker.schedulePeriodicSync(this)
 
 
 
@@ -115,6 +117,7 @@ class MainActivity : AppCompatActivity() {
     private fun handleNotificationIntent() {
         if (intent?.getBooleanExtra("OPEN_MOVIE_DETAILS", false) == true) {
             val movieId = intent.getIntExtra("MOVIE_ID", -1)
+            val mediaType = intent.getStringExtra(Constants.MEDIA_SEND_REQUEST_TYPE_KEY)
             
             if (movieId != -1) {
                 // Navigate to movie details with a delay to ensure nav controller is ready
@@ -122,7 +125,8 @@ class MainActivity : AppCompatActivity() {
                     try {
                         val currentDestination = navController.currentDestination?.id
                         val bundle = bundleOf(
-                            Constants.MEDIA_SEND_REQUEST_ID_KEY to movieId
+                            Constants.MEDIA_SEND_REQUEST_ID_KEY to movieId,
+                            Constants.MEDIA_SEND_REQUEST_TYPE_KEY to mediaType
                         )
                         
                         // Navigate from a valid destination that has an action to movieDetailsFragment
@@ -160,8 +164,9 @@ class MainActivity : AppCompatActivity() {
                             }
                         }
                         
-                        // Clear the intent flag to prevent re-navigation on config changes
+                        // Clear the intent flags to prevent re-navigation on config changes
                         intent?.removeExtra("OPEN_MOVIE_DETAILS")
+                        intent?.removeExtra(Constants.MEDIA_SEND_REQUEST_TYPE_KEY)
                     } catch (e: Exception) {
                         e.printStackTrace()
                     }

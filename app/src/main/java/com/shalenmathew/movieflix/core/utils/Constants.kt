@@ -24,6 +24,7 @@ object Constants {
 
     const val MEDIA_SEND_REQUEST_KEY = "media_set_fragment_result_request_key"
     const val MEDIA_SEND_REQUEST_ID_KEY = "media_set_fragment_result_request_id_key"
+    const val MEDIA_SEND_REQUEST_TYPE_KEY = "media_set_fragment_result_request_type_key"
 
     const val TRAILER = "Trailer"
     const val TEASER = "Teaser";

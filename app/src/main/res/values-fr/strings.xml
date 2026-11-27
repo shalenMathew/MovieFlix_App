@@ -157,6 +157,8 @@
     <string name="label_theme_color" translatable="false">Theme Color:</string>
     <string name="widget_up_next_title" translatable="false">UP Next</string>
     <string name="widget_up_next_description" translatable="false">Track your next episodes and watch progress for your series.</string>
+    <string name="widget_trending_title" translatable="false">Tendances</string>
+    <string name="widget_trending_description" translatable="false">Découvrez les films et séries tendances actuels.</string>
     <string name="template_keep_it_simple" translatable="false">Keep It Simple</string>
     <string name="template_film_still" translatable="false">Old Polaroid</string>
     <string name="template_retro_drop" translatable="false">Retro Drop</string>

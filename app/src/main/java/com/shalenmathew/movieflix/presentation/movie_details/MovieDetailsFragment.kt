@@ -1595,7 +1595,33 @@ class MovieDetailsFragment : BottomSheetDialogFragment() {
         // Check for ID-based navigation first
         val movieId = arguments?.getInt(Constants.MEDIA_SEND_REQUEST_ID_KEY, -1) ?: -1
         if (movieId != -1) {
-            homeInfoViewModel.getMovieDetails(movieId)
+            val mediaType = arguments?.getString(Constants.MEDIA_SEND_REQUEST_TYPE_KEY)
+
+            // 1. Immediately paint UI from in-memory cached home feed if available (zero blank flicker)
+            val cachedHomeFeed = homeInfoViewModel.homeFeedList.value?.data
+            val cachedMovie = cachedHomeFeed?.homeFeedResponseList
+                ?.flatMap { it.list }
+                ?.firstOrNull { it.id == movieId }
+
+            if (cachedMovie != null) {
+                bindMovieData(cachedMovie)
+            }
+
+            // 2. Fetch network details based on accurate mediaType
+            if (mediaType == "tv") {
+                isTVShow = true
+                mediaId = movieId
+                binding.tabsSection.visibility = View.VISIBLE
+                binding.aboutSection.visibility = View.VISIBLE
+                binding.episodesSection.visibility = View.GONE
+
+                homeInfoViewModel.getTVDetail(movieId)
+                homeInfoViewModel.getTVTrailer(movieId)
+                loadSecondaryData(movieId)
+                seriesTrackingViewModel.checkTrackingStatus(movieId)
+            } else {
+                homeInfoViewModel.getMovieDetails(movieId)
+            }
             return
         }
 
