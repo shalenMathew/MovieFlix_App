@@ -13,4 +13,5 @@
     android:updatePeriodMillis="0"
     android:description="@string/widget_trending_description"
     android:initialLayout="@layout/glance_default_loading_layout"
+    android:previewImage="@drawable/widget_trending"
     android:previewLayout="@layout/widget_trending_preview" />

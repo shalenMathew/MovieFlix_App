@@ -10,4 +10,5 @@
     android:updatePeriodMillis="0"
     android:description="@string/widget_search_description"
     android:initialLayout="@layout/glance_default_loading_layout"
+    android:previewImage="@drawable/widget_search"
     android:previewLayout="@layout/widget_search_preview" />

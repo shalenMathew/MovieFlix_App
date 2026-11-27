@@ -13,27 +13,11 @@
         app:cardPreventCornerOverlap="false"
         app:cardBackgroundColor="#000000">
 
-        <LinearLayout
+        <ImageView
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:orientation="vertical"
-            android:padding="14dp">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/widget_trending_title"
-                android:textColor="#FFFFFF"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:text="@string/widget_trending_description"
-                android:textColor="#AAAAAA"
-                android:textSize="12sp" />
-        </LinearLayout>
+            android:scaleType="fitXY"
+            android:src="@drawable/widget_trending"
+            android:contentDescription="@null" />
     </androidx.cardview.widget.CardView>
 </FrameLayout>
