@@ -112,6 +112,7 @@ class MainActivity : AppCompatActivity() {
         // Handle notification intent - open movie details if launched from notification
         handleNotificationIntent()
         handleUpNextWidgetIntent()
+        handleSearchWidgetIntent()
     }
 
     private fun handleNotificationIntent() {
@@ -225,9 +226,41 @@ class MainActivity : AppCompatActivity() {
         setIntent(intent)
         handleNotificationIntent()
         handleUpNextWidgetIntent()
+        handleSearchWidgetIntent()
+    }
+
+    private fun handleSearchWidgetIntent() {
+        if (intent?.getBooleanExtra(EXTRA_OPEN_SEARCH, false) != true) return
+
+        val destinationListener = object : androidx.navigation.NavController.OnDestinationChangedListener {
+            override fun onDestinationChanged(
+                controller: androidx.navigation.NavController,
+                destination: androidx.navigation.NavDestination,
+                arguments: Bundle?
+            ) {
+                if (destination.id == R.id.splashFragment || destination.id == R.id.introFragment) return
+
+                controller.removeOnDestinationChangedListener(this)
+                intent?.removeExtra(EXTRA_OPEN_SEARCH)
+
+                if (destination.id != R.id.searchFragment) {
+                    controller.navigate(
+                        R.id.searchFragment,
+                        bundleOf("AUTO_FOCUS_SEARCH" to true)
+                    )
+                }
+            }
+        }
+        navController.addOnDestinationChangedListener(destinationListener)
+        destinationListener.onDestinationChanged(
+            navController,
+            navController.currentDestination ?: return,
+            navController.currentBackStackEntry?.arguments
+        )
     }
 
     companion object {
         const val EXTRA_OPEN_TRACKING = "open_tracking_from_widget"
+        const val EXTRA_OPEN_SEARCH = "open_search_from_widget"
     }
 }

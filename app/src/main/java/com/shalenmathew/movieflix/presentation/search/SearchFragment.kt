@@ -57,6 +57,18 @@ class SearchFragment : BaseFragment() {
         intit()
         setUpObservers()
         clickHandlers()
+        handleAutoFocus()
+    }
+
+    private fun handleAutoFocus() {
+        if (arguments?.getBoolean("AUTO_FOCUS_SEARCH", false) == true) {
+            arguments?.remove("AUTO_FOCUS_SEARCH")
+            binding.fragmentSearchEt.postDelayed({
+                binding.fragmentSearchEt.requestFocus()
+                val imm = requireContext().getSystemService(android.content.Context.INPUT_METHOD_SERVICE) as? android.view.inputmethod.InputMethodManager
+                imm?.showSoftInput(binding.fragmentSearchEt, android.view.inputmethod.InputMethodManager.SHOW_IMPLICIT)
+            }, 300)
+        }
     }
 
     private fun clickHandlers() {

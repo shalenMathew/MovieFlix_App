@@ -94,6 +94,8 @@ data class TrendingWidgetItem(
 
 class TrendingWidget : GlanceAppWidget() {
 
+    override val sizeMode: androidx.glance.appwidget.SizeMode = androidx.glance.appwidget.SizeMode.Exact
+
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         val trendingItems = loadTrendingItems(context)
 
