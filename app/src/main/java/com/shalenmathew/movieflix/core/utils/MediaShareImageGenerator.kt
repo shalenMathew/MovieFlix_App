@@ -560,6 +560,22 @@ private fun showMediaSharePreviewBottomSheet(
     view.findViewById<View>(R.id.chip_media_character).visibility = View.VISIBLE
     view.findViewById<View>(R.id.chip_media_heatmap).visibility = if (isTv) View.VISIBLE else View.GONE
     customPosterBtn.visibility = View.VISIBLE
+    val chipBackgroundColors = android.content.res.ColorStateList(
+        arrayOf(intArrayOf(android.R.attr.state_checked), intArrayOf()),
+        intArrayOf(
+            ContextCompat.getColor(ctx, R.color.app_color),
+            ContextCompat.getColor(ctx, R.color.dark_gray)
+        )
+    )
+    chipGroup?.let { group ->
+        for (index in 0 until group.childCount) {
+            (group.getChildAt(index) as? com.google.android.material.chip.Chip)?.apply {
+                chipBackgroundColor = chipBackgroundColors
+                checkedIconTint = ContextCompat.getColorStateList(ctx, R.color.white)
+                setTextColor(ContextCompat.getColorStateList(ctx, R.color.white))
+            }
+        }
+    }
     chipGroup?.check(R.id.chip_media_simple)
 
     var selectedTemplate = MediaShareTemplate.KEEP_IT_SIMPLE

@@ -37,6 +37,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/search_hint"
+            android:textColor="@color/white"
             android:textColorHint="@color/white"
             android:padding="12dp"
             android:fontFamily="@font/montserrat_medium"
