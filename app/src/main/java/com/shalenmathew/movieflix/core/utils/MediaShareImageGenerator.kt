@@ -156,6 +156,19 @@ object MediaShareImageGenerator {
             val headersRow = shareView.findViewById<LinearLayout>(R.id.heatmap_season_headers_row)
             val avgRowContainer = shareView.findViewById<LinearLayout>(R.id.heatmap_avg_row_container)
 
+            val seasonCount = seasonRatingsMap?.keys?.size?.coerceIn(1, 10) ?: 1
+            val canvasWidth = if (seasonCount > 5) 1080 + ((seasonCount - 5) * 110) else 1080
+            val contentWidth = canvasWidth - 120
+            val posterColumnWidth = (contentWidth * 0.30f).toInt()
+            val columnGap = 20
+            val maxEpisodeCount = seasonRatingsMap?.values?.maxOfOrNull { it.size }?.coerceAtMost(30) ?: 30
+            val labelWidth = if (maxEpisodeCount >= 10) 78 else 60
+            val gridWidth = contentWidth - posterColumnWidth - columnGap
+            val cellWidth = ((gridWidth - labelWidth) / seasonCount).coerceAtMost(106)
+            val cellHeight = (cellWidth * 0.40f).toInt().coerceIn(32, 40)
+            val cellTextSize = cellHeight * 0.60f
+            val episodeLabelTextSize = (cellHeight * 0.72f).coerceAtMost(labelWidth * 0.48f)
+
             if (rowsContainer != null) {
                 rowsContainer.removeAllViews()
 
@@ -166,14 +179,14 @@ object MediaShareImageGenerator {
                     headersRow.removeAllViews()
                     headersRow.gravity = Gravity.CENTER_HORIZONTAL
                     headersRow.addView(TextView(context).apply {
-                        layoutParams = LinearLayout.LayoutParams(60, LinearLayout.LayoutParams.WRAP_CONTENT)
+                        layoutParams = LinearLayout.LayoutParams(labelWidth, LinearLayout.LayoutParams.WRAP_CONTENT)
                     })
                     for (sNum in availableSeasons) {
                         headersRow.addView(TextView(context).apply {
-                            layoutParams = LinearLayout.LayoutParams(100, LinearLayout.LayoutParams.WRAP_CONTENT)
+                            layoutParams = LinearLayout.LayoutParams(cellWidth, LinearLayout.LayoutParams.WRAP_CONTENT)
                             text = "S$sNum"
                             setTextColor(Color.parseColor("#AAAAAA"))
-                            textSize = 20f
+                            setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, episodeLabelTextSize)
                             gravity = Gravity.CENTER
                             typeface = ResourcesCompat.getFont(context, R.font.montserrat_bold)
                         })
@@ -197,10 +210,12 @@ object MediaShareImageGenerator {
                     }
 
                     val labelTv = TextView(context).apply {
-                        layoutParams = LinearLayout.LayoutParams(60, LinearLayout.LayoutParams.WRAP_CONTENT)
+                        layoutParams = LinearLayout.LayoutParams(labelWidth, LinearLayout.LayoutParams.WRAP_CONTENT)
                         text = "E$epNum"
+                        maxLines = 1
+                        includeFontPadding = false
                         setTextColor(Color.parseColor("#AAAAAA"))
-                        textSize = 14f
+                        setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, episodeLabelTextSize)
                         typeface = ResourcesCompat.getFont(context, R.font.montserrat_bold)
                     }
                     rowLayout.addView(labelTv)
@@ -232,13 +247,15 @@ object MediaShareImageGenerator {
                         }
 
                         val cellTv = TextView(context).apply {
-                            layoutParams = LinearLayout.LayoutParams(100, 40).apply {
+                            layoutParams = LinearLayout.LayoutParams(cellWidth - 6, cellHeight).apply {
                                 setMargins(3, 0, 3, 0)
                             }
                             gravity = Gravity.CENTER
                             text = scoreText
                             setTextColor(textColor)
-                            textSize = 14f
+                            setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, cellTextSize)
+                            includeFontPadding = false
+                            maxLines = 1
                             typeface = ResourcesCompat.getFont(context, R.font.montserrat_bold)
                             background = bgDrawable
                         }
@@ -252,7 +269,12 @@ object MediaShareImageGenerator {
                     avgRowContainer.removeAllViews()
                     avgRowContainer.gravity = Gravity.CENTER_HORIZONTAL
                     if (labelView != null) {
-                        labelView.layoutParams = LinearLayout.LayoutParams(60, LinearLayout.LayoutParams.WRAP_CONTENT)
+                        labelView.layoutParams = LinearLayout.LayoutParams(labelWidth, LinearLayout.LayoutParams.WRAP_CONTENT)
+                        (labelView as? TextView)?.apply {
+                            setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, episodeLabelTextSize)
+                            includeFontPadding = false
+                            maxLines = 1
+                        }
                         avgRowContainer.addView(labelView)
                     }
 
@@ -280,13 +302,13 @@ object MediaShareImageGenerator {
                         }
 
                         val avgCellTv = TextView(context).apply {
-                            layoutParams = LinearLayout.LayoutParams(100, 50).apply {
+                            layoutParams = LinearLayout.LayoutParams(cellWidth - 6, cellHeight).apply {
                                 setMargins(3, 0, 3, 0)
                             }
                             gravity = Gravity.CENTER
                             text = avgText
                             setTextColor(textColor)
-                            textSize = 16f
+                            setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, cellTextSize)
                             typeface = ResourcesCompat.getFont(context, R.font.montserrat_bold)
                             includeFontPadding = false
                             setPadding(0, 4, 0, 4)
@@ -343,12 +365,9 @@ object MediaShareImageGenerator {
             }
         }
 
-        val seasonCount = (seasonRatingsMap?.keys?.size ?: 4).coerceAtMost(10)
+        val seasonCount = (seasonRatingsMap?.keys?.size ?: 1).coerceIn(1, 10)
         val width = if (template == MediaShareTemplate.SERIES_HEATMAP_POSTER) {
-            val gridWidth = 60 + (seasonCount * 106)
-            val widthNeededForGrid = gridWidth * 3 / 2 + 140
-            val existingWidth = 1080 + ((seasonCount - 5).coerceAtLeast(0) * 110)
-            maxOf(existingWidth, widthNeededForGrid)
+            if (seasonCount > 5) 1080 + ((seasonCount - 5) * 110) else 1080
         } else {
             1080
         }
@@ -366,8 +385,7 @@ object MediaShareImageGenerator {
                 val episodeCount = shareView.findViewById<LinearLayout>(
                     R.id.heatmap_episodes_rows_container
                 )?.childCount ?: 0
-                val maxCardHeight = if (episodeCount >= 10) 560 else 460
-                val cardHeight = (gridHeight - titleHeight).coerceAtLeast(0).coerceAtMost(maxCardHeight)
+                val cardHeight = (gridHeight - titleHeight).coerceAtLeast(0)
                 posterCard.layoutParams = posterCard.layoutParams.apply {
                     height = cardHeight
                 }
@@ -377,9 +395,11 @@ object MediaShareImageGenerator {
                 )
             }
         }
-        val measuredHeight = shareView.measuredHeight.coerceAtLeast(100)
+        val bottomPadding = if (template == MediaShareTemplate.SERIES_HEATMAP_POSTER) {
+            shareView.findViewById<View>(R.id.heatmap_episodes_rows_container)?.height?.let { it / 10 } ?: 0
+        } else 0
+        val measuredHeight = (shareView.measuredHeight + bottomPadding).coerceAtLeast(100)
         shareView.layout(0, 0, width, measuredHeight)
-
         val bitmap = Bitmap.createBitmap(width, measuredHeight, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
         shareView.draw(canvas)
