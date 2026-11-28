@@ -25,6 +25,7 @@
         app:autoSizeMinTextSize="40px"
         app:autoSizeMaxTextSize="96px"
         android:includeFontPadding="false"
+        android:lineSpacingExtra="-18px"
         android:maxLines="2"
         android:ellipsize="end"
         tools:text="bear" />
