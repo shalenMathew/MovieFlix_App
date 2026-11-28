@@ -576,9 +576,18 @@ private fun showMediaSharePreviewBottomSheet(
             }
         }
     }
-    chipGroup?.check(R.id.chip_media_simple)
-
-    var selectedTemplate = MediaShareTemplate.KEEP_IT_SIMPLE
+    var selectedTemplate = if (isTv && shareData.isHeatmapAllowed) {
+        MediaShareTemplate.SERIES_HEATMAP_POSTER
+    } else {
+        MediaShareTemplate.KEEP_IT_SIMPLE
+    }
+    chipGroup?.check(
+        if (selectedTemplate == MediaShareTemplate.SERIES_HEATMAP_POSTER) {
+            R.id.chip_media_heatmap
+        } else {
+            R.id.chip_media_simple
+        }
+    )
     var isCustomImage = false
     var customBitmap: Bitmap? = null
 
