@@ -82,6 +82,10 @@
 
     <style name="TrackingAlertDialog" parent="Theme.Material3.DayNight.Dialog.Alert">
         <item name="android:windowBackground">@drawable/tracking_dialog_bg</item>
+        <item name="android:colorBackground">@color/gray_shade_1</item>
+        <item name="colorSurface">@color/gray_shade_1</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorPrimary">@color/app_color</item>
         <item name="android:textColorPrimary">@color/white</item>
         <item name="android:textColorSecondary">@color/text_secondary</item>
         <item name="colorAccent">@color/white</item>

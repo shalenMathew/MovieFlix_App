@@ -273,6 +273,22 @@ class ListDetailsFragment : Fragment() {
         val downloadBtn = view.findViewById<View>(R.id.share_download_btn)
         val shareBtn = view.findViewById<View>(R.id.share_now_btn)
         val cancelBtn = view.findViewById<View>(R.id.share_cancel_btn)
+        val chipBackgroundColors = android.content.res.ColorStateList(
+            arrayOf(intArrayOf(android.R.attr.state_checked), intArrayOf()),
+            intArrayOf(
+                androidx.core.content.ContextCompat.getColor(requireContext(), R.color.app_color),
+                androidx.core.content.ContextCompat.getColor(requireContext(), R.color.dark_gray)
+            )
+        )
+        chipGroup?.let { group ->
+            for (index in 0 until group.childCount) {
+                (group.getChildAt(index) as? com.google.android.material.chip.Chip)?.apply {
+                    chipBackgroundColor = chipBackgroundColors
+                    checkedIconTint = androidx.core.content.ContextCompat.getColorStateList(requireContext(), R.color.white)
+                    setTextColor(androidx.core.content.ContextCompat.getColorStateList(requireContext(), R.color.white))
+                }
+            }
+        }
 
         var selectedTemplate = ListShareTemplate.CLASSIC_DARK
         var currentBitmap = ListShareImageGenerator.generateImage(
