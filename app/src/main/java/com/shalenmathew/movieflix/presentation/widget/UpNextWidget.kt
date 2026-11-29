@@ -173,14 +173,23 @@ private fun UpNextWidgetContent(context: Context, items: List<UpNextItem>) {
                 .clickable(actionStartActivity(upNextIntent(context))),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Text(
-                text = "UP Next",
-                style = TextStyle(
-                    color = ColorProvider(day = Color.White, night = Color.White),
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold
+            Column {
+                Text(
+                    text = "UP Next",
+                    style = TextStyle(
+                        color = ColorProvider(day = Color.White, night = Color.White),
+                        fontSize = 20.sp,
+                        fontWeight = FontWeight.Bold
+                    )
                 )
-            )
+                Text(
+                    text = "Episodes to watch next",
+                    style = TextStyle(
+                        color = ColorProvider(day = Color(0xFFAAAAAA), night = Color(0xFFAAAAAA)),
+                        fontSize = 12.sp
+                    )
+                )
+            }
 
             Spacer(modifier = GlanceModifier.defaultWeight())
 
