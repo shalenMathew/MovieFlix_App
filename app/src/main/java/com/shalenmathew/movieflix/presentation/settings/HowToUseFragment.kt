@@ -94,7 +94,7 @@ class HowToUseFragment : Fragment() {
             FAQRow.Item(
                 FAQItem(
                     "What are Lists?",
-                    "Customizable folders designed to help you organize and categorize your media."
+                    "Folders designed to help you organize and categorize your media."
                 )
             ),
             FAQRow.Item(
@@ -133,7 +133,7 @@ class HowToUseFragment : Fragment() {
             FAQRow.Item(
                 FAQItem(
                     "What is the Tracking feature?",
-                    "It helps you keep record of your progress through TV shows. You can start tracking a series from its detail screen under 'More Options'. Once tracked, use the Tracking tab to mark episodes as watched."
+                    "It helps you in keeping progress of watched episodes of a series your following. You can start tracking a series from its detail screen under 'More Options'. Once tracked, use the Tracking tab to mark episodes as watched."
                 )
             ),
             FAQRow.Item(
