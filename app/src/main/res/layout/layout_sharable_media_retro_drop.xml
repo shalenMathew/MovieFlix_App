@@ -65,7 +65,7 @@
         android:gravity="center"
         android:textColor="#FDEDC9"
         android:textSize="96px"
-        android:lineHeight="90px"
+        android:lineHeight="120px"
         app:autoSizeTextType="uniform"
         app:autoSizeMinTextSize="48px"
         app:autoSizeMaxTextSize="96px"
