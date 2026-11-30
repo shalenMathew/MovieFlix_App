@@ -110,7 +110,6 @@ class MovieDetailsRepositoryImpl(
                     localDataSource.insertHomeFeedData(HomeFeedEntity(
                         bannerMovies = movieBannerOnHomeList.body()?.results ?: emptyList(),
                         homeFeedResponseList = wholeMoviesList))
-                    com.shalenmathew.movieflix.presentation.widget.updateTrendingWidget(appContext)
                 }
 
             }

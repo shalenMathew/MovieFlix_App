@@ -1,5 +1,6 @@
 package com.shalenmathew.movieflix.presentation.viewmodels
 
+import android.content.Context
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
@@ -16,13 +17,17 @@ import com.shalenmathew.movieflix.domain.model.TVSeason
 import com.shalenmathew.movieflix.domain.model.WatchProviders
 import com.shalenmathew.movieflix.domain.usecases.GetMovieInfo
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 @HiltViewModel
-class HomeInfoViewModel @Inject constructor(private val getMovieInfo: GetMovieInfo):ViewModel() {
+class HomeInfoViewModel @Inject constructor(
+    private val getMovieInfo: GetMovieInfo,
+    @ApplicationContext private val appContext: Context
+) : ViewModel() {
 
     private var _homeFeedList:MutableLiveData<NetworkResults<HomeFeedData>> = MutableLiveData()
     var homeFeedList:LiveData<NetworkResults<HomeFeedData>> = _homeFeedList
@@ -73,7 +78,10 @@ class HomeInfoViewModel @Inject constructor(private val getMovieInfo: GetMovieIn
 
     viewModelScope.launch {
         getMovieInfo.getMovieInfo().onEach {  // onEach -> each time a data is emitted the below block will run
-            _homeFeedList.value=it
+            _homeFeedList.value = it
+            if (it is NetworkResults.Success) {
+                com.shalenmathew.movieflix.presentation.widget.updateTrendingWidget(appContext)
+            }
         }.launchIn(this) // -> launchIn is used to launch the collection of the Flow inside a specific coroutine scope.
     // Instead of manually calling 'collect', launchIn automatically starts collecting the Flow in the scope you specify.
 
