@@ -44,6 +44,7 @@ MovieFlix is an ad-free, No Sign-In, Open-source journal for tracking your favou
 |:-----------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------:|
 | ![ps3](https://github.com/user-attachments/assets/fd008344-126a-49ae-9699-da5092f9d291)  | ![ps4](https://github.com/user-attachments/assets/d667ee51-0e1e-481b-b66f-0f970506a335)  |
 | ![ps5](https://github.com/user-attachments/assets/44d2d299-6f84-44b2-84f7-628e084ec64b)  | ![ps6](https://github.com/user-attachments/assets/ae1a46ea-7b61-4778-97cd-b8bfab25bf59)  |
+| ![ps7](https://github.com/user-attachments/assets/d2ded98c-e134-4e21-a316-8151524d3fdb)  | ![ps8](https://github.com/user-attachments/assets/1df37c8c-1b29-4b37-a2a6-2f78c1f8c20a)  |
 
 
 
