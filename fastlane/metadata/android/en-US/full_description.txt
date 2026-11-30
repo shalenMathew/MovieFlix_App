@@ -1,4 +1,6 @@
-A movie diary for cinephile for tracking every movie and TV show you watch.
+A no sign-in movie diary for cinephile for tracking every movie and TV show you watch.
+
+Don't need to create account , just install & browse
 
 Create aesthetic movie cards to share like Spotify songs, manage your watchlist, track episode-by-episode progress,
 dive deep into cast filmographies, and maintain your personal movie diary—all in one beautifully designed Android app
@@ -6,12 +8,12 @@ powered by TMDB API
 
 Features 
 
-- Discover movies and shows
-- Save Movies in WatchList & Favourites offline
-- Share movies & shows like a beautiful posters in socials
-- Keep track of episodes you have watched
-- Add necessary widgets on your home screen
-- Get details about the latest episodes of your favourite shows
-- Add personal notes to your favourite movies & shows
-- Watch official trailers instantly
-- Schedule and get notified when it’s time to watch
+- Discovery : Discover & Browse movies and shows
+- Library : Save Movies & shows in WatchList & Favourites offline
+- Sharing : Share movies & shows as beautiful posters in socials
+- Track episodes : Keep track of episodes you have watched for any shows
+- List : Organize your media in folders like structure
+- Widgets : Add necessary widgets on your home screen
+- Notes : Add personal notes to your favourite movies & shows
+- Schedule: Schedule and get notified when it’s time to watch
+- BackUp data :  import & export your data as zip
