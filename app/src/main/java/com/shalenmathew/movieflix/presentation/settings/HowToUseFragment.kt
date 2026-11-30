@@ -124,7 +124,7 @@ class HowToUseFragment : Fragment() {
             FAQRow.Item(
                 FAQItem(
                     "What is Media Gallery?",
-                    "Located in the movie detail screen, this feature allows you to save your favorite scenes, fan art, or personal media related to that title."
+                    "Located in the movie detail screen, this feature allows you to save your favorite scenes, fan art, or personal media related to that title.This only only unlocks for your favorite titles"
                 )
             ),
 

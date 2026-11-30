@@ -6,12 +6,12 @@ powered by TMDB API
 
 Features 
 
-- Discover movies and show
-- Offline support
-- Save Movies in WatchList & Favourites
-- Share movies with family and friends
-- Watch official trailers instantly
-- Search for your favourite movies and shows
+- Discover movies and shows
+- Save Movies in WatchList & Favourites offline
+- Share movies & shows like a beautiful posters in socials
+- Keep track of episodes you have watched
+- Add necessary widgets on your home screen
 - Get details about the latest episodes of your favourite shows
 - Add personal notes to your favourite movies & shows
+- Watch official trailers instantly
 - Schedule and get notified when it’s time to watch
