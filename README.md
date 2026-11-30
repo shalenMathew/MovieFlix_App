@@ -16,9 +16,9 @@
 ![Adobe Express - rec (1)](https://github.com/user-attachments/assets/f7c5b24e-4606-49f3-a809-e9a39c7e6f1b)
 
 
-### Your Ad-Free, Open-Source Media Diary
+### Your Ad-Free, No Sign-In, Open-Source Media Diary
 
-MovieFlix is an ad-free, open-source journal for tracking your favourite movies and TV shows offline—from managing your watchlist and tracking series progress to sharing your movies & shows as custom Spotify-style cards.
+MovieFlix is an ad-free, No Sign-In, Open-source journal for tracking your favourite movies and TV shows offline—from managing your watchlist and tracking series progress to sharing your movies & shows as custom Spotify-style cards.
 
 ### Get From
 > [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" height="80">](https://f-droid.org/en/packages/com.shalenmathew.movieflix)
@@ -62,16 +62,15 @@ MovieFlix is an ad-free, open-source journal for tracking your favourite movies 
 - **Notifications**: schedule alerts for movies at the chosen time
 
 ## Features ⚙️
-- Discover movies and show
-- Offline support
-- Save Movies in WatchList & Favourites
-- Track the seasons and episodes of the TV shows you're currently watching.
-- Share movies with family and friends
-- Watch official trailers instantly
-- Browse for your favourite movies and shows
-- Get details about the latest episodes of your favourite shows
-- Add personal notes to your favourite movies & shows
-- Schedule and get notified when it’s time to watch
+- **Discovery** : Discover & Browse movies and shows
+- **Library** : Save Movies & shows in WatchList & Favourites offline
+- **Sharing** : Share movies & shows as beautiful posters in socials
+- **Track episodes** : Keep track of episodes you have watched for any shows
+- **List** : Organize your media in folders like structure
+- **Widgets** : Add necessary widgets on your home screen
+- **Notes** : Add personal notes to your favourite movies & shows
+- **Schedule** : Schedule and get notified when it’s time to watch
+- **BackUp data** :  import & export your data as zip
 
 ## 🚀 Roadmap
 
