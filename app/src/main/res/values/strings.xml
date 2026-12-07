@@ -269,4 +269,47 @@
     <string name="lbl_collection_desc">Save your favorite scenes or fan art from gallery</string>
     <string name="btn_remove_from_watchlist">Remove from Watchlist</string>
     <string name="btn_remove_from_favorites">Remove from Favorites</string>
+
+    <!-- FAQ Section -->
+    <string name="faq_header_widget">Widget Setup &amp; Issues</string>
+    <string name="faq_q_add_widget">How to add the widget?</string>
+    <string name="faq_a_add_widget">Long-press an empty space on your device home screen, select \'Widgets\', find MovieFlix, and place the \'Up Next\' widget on your screen.</string>
+    <string name="faq_q_battery_opt">How does battery optimization affect the widget?</string>
+    <string name="faq_a_battery_opt">System battery optimization can restrict background processes and delay image loading for widgets. For the best experience and reliable poster updates, set MovieFlix\'s battery usage to \'Unrestricted\' or \'No restrictions\' in your device\'s app settings.</string>
+    <string name="faq_q_widget_sync">Why don\'t recent changes reflect immediately on the widget?</string>
+    <string name="faq_a_widget_sync">Android limits widget refresh frequency to preserve battery, so updates might not appear right away. You can tap the refresh icon on the top right of the widget after a few moments. Additionally, the widget automatically performs a background sync every 6 hours to resolve any staleness.</string>
+
+    <string name="faq_header_notifications">Notifications</string>
+    <string name="faq_q_notification_not_shown">Why is the notification not displayed?</string>
+    <string name="faq_a_notification_not_shown">Ensure that notification permissions are granted in your device settings. Also, check if the app is excluded from battery optimization, as strict power-saving modes can delay or block scheduled reminders.</string>
+    <string name="faq_q_schedule_reminders">How to schedule watch reminders?</string>
+    <string name="faq_a_schedule_reminders">On any movie or show detail screen, choose the notification icon or options to schedule a reminder for the exact date and time you want to watch.</string>
+
+    <string name="faq_header_library">Library &amp; Organizing</string>
+    <string name="faq_q_what_is_watchlist">What is Watchlist?</string>
+    <string name="faq_a_what_is_watchlist">A dedicated space to save movies and TV shows you want to watch later.</string>
+    <string name="faq_q_what_is_favorites">What is Favorites?</string>
+    <string name="faq_a_what_is_favorites">A place to keep all your favorite movies and shows in one central location.</string>
+    <string name="faq_q_what_are_lists">What are Lists?</string>
+    <string name="faq_a_what_are_lists">Folders designed to help you organize and categorize your media.</string>
+    <string name="faq_q_what_are_collections">What are Collections?</string>
+    <string name="faq_a_what_are_collections">Folders within your Watchlist and Favorites to keep your library organized as it grows.</string>
+    <string name="faq_q_pinning_lists">How does pinning lists work?</string>
+    <string name="faq_a_pinning_lists">You can pin any list to your Favorites or Watchlist for quicker access. Lists created within those tabs are automatically pinned, but you can also manually manage pins from the Lists tab.</string>
+    <string name="faq_q_hold_poster">Hold poster for quick options</string>
+    <string name="faq_a_hold_poster">By long-pressing any movie or show poster in your Favorites or Watchlist, you can quickly share, remove, or add it to a list.</string>
+    <string name="faq_q_change_posters">Changing posters &amp; banners</string>
+    <string name="faq_a_change_posters">You can customize the poster or banner of any movie or show with official artwork or images from your device gallery in both your Watchlist and Favorites. Simply long-press any poster to open options and select \'Change Poster\' or \'Change Banner\'.</string>
+    <string name="faq_q_media_gallery">What is Media Gallery?</string>
+    <string name="faq_a_media_gallery">Located in the movie detail screen, this feature allows you to save your favorite scenes, fan art, or personal media related to that title. This only unlocks for your favorite titles.</string>
+
+    <string name="faq_header_series">Series Tracking</string>
+    <string name="faq_q_tracking_feature">What is the Tracking feature?</string>
+    <string name="faq_a_tracking_feature">It helps you in keeping progress of watched episodes of a series you are following. You can start tracking a series from its detail screen under \'More Options\'. Once tracked, use the Tracking tab to mark episodes as watched.</string>
+    <string name="faq_q_customize_tracking_banners">Customize Tracking banners</string>
+    <string name="faq_a_customize_tracking_banners">In the Tracking tab, long-press on any series banner to customize its look with official artwork or your own gallery images.</string>
+
+    <string name="faq_header_backup">App Data &amp; Backup</string>
+    <string name="faq_q_backup_data">How to backup data?</string>
+    <string name="faq_a_backup_data">Go to Settings &gt; Backup to export your data as a file. You can import this file later to restore your entire library.</string>
 </resources>

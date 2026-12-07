@@ -148,4 +148,47 @@
     <string name="add_banner_from_gallery">Añadir banner de la galería</string>
     <string name="lbl_my_gallery">Galería de medios</string>
     <string name="lbl_add_to_gallery">Añadir a la galería</string>
+
+    <!-- FAQ Section -->
+    <string name="faq_header_widget">Configuración y problemas del widget</string>
+    <string name="faq_q_add_widget">¿Cómo añadir el widget?</string>
+    <string name="faq_a_add_widget">Mantén pulsado un espacio vacío en la pantalla de inicio, selecciona \'Widgets\', busca MovieFlix y coloca el widget \'A continuación\'.</string>
+    <string name="faq_q_battery_opt">¿Cómo afecta la optimización de batería al widget?</string>
+    <string name="faq_a_battery_opt">La optimización de batería del sistema puede restringir los procesos en segundo plano y retrasar las imágenes. Para una mejor experiencia, establece el uso de batería de MovieFlix en \'Sin restricciones\' en los ajustes de tu dispositivo.</string>
+    <string name="faq_q_widget_sync">¿Por qué los cambios recientes no aparecen de inmediato en el widget?</string>
+    <string name="faq_a_widget_sync">Android limita la frecuencia de actualización para ahorrar batería. Puedes tocar el icono de actualización arriba a la derecha. Además, el widget se sincroniza automáticamente cada 6 horas.</string>
+
+    <string name="faq_header_notifications">Notificaciones</string>
+    <string name="faq_q_notification_not_shown">¿Por qué no se muestra la notificación?</string>
+    <string name="faq_a_notification_not_shown">Asegúrate de conceder permisos de notificación en los ajustes de tu dispositivo y de que la aplicación esté excluida de la optimización de batería.</string>
+    <string name="faq_q_schedule_reminders">¿Cómo programar recordatorios?</string>
+    <string name="faq_a_schedule_reminders">En la pantalla de detalles de cualquier película o serie, selecciona el icono de notificación u opciones para programar un recordatorio con fecha y hora.</string>
+
+    <string name="faq_header_library">Biblioteca y organización</string>
+    <string name="faq_q_what_is_watchlist">¿Qué es la Lista de seguimiento?</string>
+    <string name="faq_a_what_is_watchlist">Un espacio dedicado para guardar las películas y series que quieres ver más tarde.</string>
+    <string name="faq_q_what_is_favorites">¿Qué son los Favoritos?</string>
+    <string name="faq_a_what_is_favorites">Un lugar para conservar todas tus películas y series favoritas en una ubicación central.</string>
+    <string name="faq_q_what_are_lists">¿Qué son las Listas?</string>
+    <string name="faq_a_what_are_lists">Carpetas diseñadas para ayudarte a organizar y categorizar tus contenidos.</string>
+    <string name="faq_q_what_are_collections">¿Qué son las Colecciones?</string>
+    <string name="faq_a_what_are_collections">Carpetas dentro de tu Lista de seguimiento y Favoritos para mantener ordenada tu biblioteca a medida que crece.</string>
+    <string name="faq_q_pinning_lists">¿Cómo funciona fijar listas?</string>
+    <string name="faq_a_pinning_lists">Puedes fijar cualquier lista a Favoritos o Lista de seguimiento para un acceso rápido. Las listas creadas en esas pestañas se fijan automáticamente.</string>
+    <string name="faq_q_hold_poster">Mantén pulsado el póster para opciones rápidas</string>
+    <string name="faq_a_hold_poster">Al mantener pulsado cualquier póster en Favoritos o Lista de seguimiento, puedes compartirlo, eliminarlo o añadirlo a una lista rápidamente.</string>
+    <string name="faq_q_change_posters">Cambiar pósteres y banners</string>
+    <string name="faq_a_change_posters">Puedes personalizar el póster o banner de cualquier película o serie con imágenes oficiales o de tu galería. Mantén pulsado el póster y selecciona \'Cambiar póster\' o \'Cambiar banner\'.</string>
+    <string name="faq_q_media_gallery">¿Qué es la Galería de medios?</string>
+    <string name="faq_a_media_gallery">Ubicada en la pantalla de detalles de la película, te permite guardar tus escenas favoritas o imágenes de fans. Solo se desbloquea para tus títulos favoritos.</string>
+
+    <string name="faq_header_series">Seguimiento de series</string>
+    <string name="faq_q_tracking_feature">¿Qué es la función de seguimiento?</string>
+    <string name="faq_a_tracking_feature">Te ayuda a llevar el progreso de los episodios vistos de las series que sigues. Puedes iniciar el seguimiento desde la pantalla de detalles en \'Más opciones\'.</string>
+    <string name="faq_q_customize_tracking_banners">Personalizar banners de seguimiento</string>
+    <string name="faq_a_customize_tracking_banners">En la pestaña Seguimiento, mantén pulsado cualquier banner de serie para personalizar su apariencia con imágenes oficiales o de tu galería.</string>
+
+    <string name="faq_header_backup">Datos de la aplicación y copia de seguridad</string>
+    <string name="faq_q_backup_data">¿Cómo hacer una copia de seguridad?</string>
+    <string name="faq_a_backup_data">Ve a Ajustes &gt; Copia de seguridad para exportar tus datos a un archivo. Puedes importarlo más tarde para restaurar toda tu biblioteca.</string>
 </resources>

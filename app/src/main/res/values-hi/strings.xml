@@ -148,4 +148,47 @@
     <string name="add_banner_from_gallery">गैलरी से बैनर जोड़ें</string>
     <string name="lbl_my_gallery">मीडिया गैलरी</string>
     <string name="lbl_add_to_gallery">गैलरी में जोड़ें</string>
+
+    <!-- FAQ Section -->
+    <string name="faq_header_widget">विजेट सेटअप और समस्याएं</string>
+    <string name="faq_q_add_widget">विजेट कैसे जोड़ें?</string>
+    <string name="faq_a_add_widget">अपनी होम स्क्रीन पर खाली जगह को लंबे समय तक दबाएं, \'विजेट\' चुनें, MovieFlix खोजें और \'Up Next\' विजेट रखें।</string>
+    <string name="faq_q_battery_opt">बैटरी ऑप्टिमाइज़ेशन विजेट को कैसे प्रभावित करता है?</string>
+    <string name="faq_a_battery_opt">सिस्टम बैटरी ऑप्टिमाइज़ेशन बैकग्राउंड प्रोसेस को सीमित कर सकता है। बेहतर अनुभव के लिए, डिवाइस सेटिंग्स में MovieFlix का उपयोग \'अप्रतिबंधित\' पर सेट करें।</string>
+    <string name="faq_q_widget_sync">हाल के बदलाव विजेट पर तुरंत क्यों नहीं दिखते?</string>
+    <string name="faq_a_widget_sync">एंड्रॉइड बैटरी बचाने के लिए विजेट रिफ्रेश फ़्रीक्वेंसी को सीमित करता है। आप विजेट के ऊपर दाईं ओर रिफ्रेश आइकन दबा सकते हैं। विजेट हर 6 घंटे में स्वचालित रूप से सिंक होता है।</string>
+
+    <string name="faq_header_notifications">सूचनाएं</string>
+    <string name="faq_q_notification_not_shown">अधिसूचना प्रदर्शित क्यों नहीं हो रही है?</string>
+    <string name="faq_a_notification_not_shown">सुनिश्चित करें कि डिवाइस सेटिंग्स में अधिसूचना अनुमतियां दी गई हैं और ऐप बैटरी ऑप्टिमाइज़ेशन से बाहर है।</string>
+    <string name="faq_q_schedule_reminders">वॉच रिमाइंडर कैसे शेड्यूल करें?</string>
+    <string name="faq_a_schedule_reminders">किसी भी फिल्म या शो के विवरण स्क्रीन पर, रिमाइंडर शेड्यूल करने के लिए अधिसूचना आइकन चुनें।</string>
+
+    <string name="faq_header_library">लाइब्रेरी और संगठन</string>
+    <string name="faq_q_what_is_watchlist">वॉचलिस्ट क्या है?</string>
+    <string name="faq_a_what_is_watchlist">उन फिल्मों और टीवी शो को सहेजने की जगह जिन्हें आप बाद में देखना चाहते हैं।</string>
+    <string name="faq_q_what_is_favorites">पसंदीदा क्या है?</string>
+    <string name="faq_a_what_is_favorites">अपनी सभी पसंदीदा फिल्मों और शो को एक जगह रखने की जगह।</string>
+    <string name="faq_q_what_are_lists">सूचियां (Lists) क्या हैं?</string>
+    <string name="faq_a_what_are_lists">आपके मीडिया को व्यवस्थित और वर्गीकृत करने में मदद करने के लिए बनाए गए फ़ोल्डर।</string>
+    <string name="faq_q_what_are_collections">संग्रह (Collections) क्या हैं?</string>
+    <string name="faq_a_what_are_collections">अपनी लाइब्रेरी को व्यवस्थित रखने के लिए आपकी वॉचलिस्ट और पसंदीदा के भीतर फ़ोल्डर।</string>
+    <string name="faq_q_pinning_lists">सूचियों को पिन करना कैसे काम करता है?</string>
+    <string name="faq_a_pinning_lists">तेज़ पहुंच के लिए आप किसी भी सूची को अपने पसंदीदा या वॉचलिस्ट पर पिन कर सकते हैं।</string>
+    <string name="faq_q_hold_poster">त्वरित विकल्पों के लिए पोस्टर दबाकर रखें</string>
+    <string name="faq_a_hold_poster">पसंदीदा या वॉचलिस्ट में किसी भी पोस्टर को लंबे समय तक दबाकर आप उसे साझा, हटा या सूची में जोड़ सकते हैं।</string>
+    <string name="faq_q_change_posters">पोस्टर और बैनर बदलना</string>
+    <string name="faq_a_change_posters">आप आधिकारिक कलाकृति या अपनी गैलरी से किसी भी फिल्म/शो के पोस्टर या बैनर को कस्टमाइज़ कर सकते हैं। पोस्टर पर लॉन्ग-प्रेस करें और \'पोस्टर बदलें\' चुनें।</string>
+    <string name="faq_q_media_gallery">मीडिया गैलरी क्या है?</string>
+    <string name="faq_a_media_gallery">मूवी विवरण स्क्रीन पर स्थित, यह सुविधा आपको पसंदीदा दृश्य या प्रशंसक कला सहेजने की अनुमति देती है। यह केवल पसंदीदा शीर्षकों के लिए अनलॉक होती है।</string>
+
+    <string name="faq_header_series">सीरीज़ ट्रैकिंग</string>
+    <string name="faq_q_tracking_feature">ट्रैकिंग सुविधा क्या है?</string>
+    <string name="faq_a_tracking_feature">यह आपको देखी गई सीरीज़ के एपिसोड की प्रगति का रिकॉर्ड रखने में मदद करता है। आप विवरण स्क्रीन से ट्रैकिंग शुरू कर सकते हैं।</string>
+    <string name="faq_q_customize_tracking_banners">ट्रैकिंग बैनर कस्टमाइज़ करें</string>
+    <string name="faq_a_customize_tracking_banners">ट्रैकिंग टैब में, आधिकारिक कलाकृति या गैलरी छवियों के साथ इसका लुक बदलने के लिए किसी भी सीरीज़ बैनर पर लॉन्ग-प्रेस करें।</string>
+
+    <string name="faq_header_backup">ऐप डेटा और बैकअप</string>
+    <string name="faq_q_backup_data">डेटा बैकअप कैसे लें?</string>
+    <string name="faq_a_backup_data">फ़ाइल के रूप में अपना डेटा निर्यात करने के लिए सेटिंग्स &gt; बैकअप पर जाएं। अपनी पूरी लाइब्रेरी को रिस्टोर करने के लिए आप इस फ़ाइल को बाद में आयात कर सकते हैं।</string>
 </resources>

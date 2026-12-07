@@ -148,4 +148,47 @@
     <string name="add_banner_from_gallery">Banner aus der Galerie hinzufügen</string>
     <string name="lbl_my_gallery">Mediengalerie</string>
     <string name="lbl_add_to_gallery">Zur Galerie hinzufügen</string>
+
+    <!-- FAQ Section -->
+    <string name="faq_header_widget">Widget-Einrichtung &amp; Probleme</string>
+    <string name="faq_q_add_widget">Wie füge ich das Widget hinzu?</string>
+    <string name="faq_a_add_widget">Drücken Sie lange auf eine freie Stelle auf Ihrem Startbildschirm, wählen Sie \'Widgets\', suchen Sie MovieFlix und platzieren Sie das \'Als Nächstes\'-Widget auf Ihrem Bildschirm.</string>
+    <string name="faq_q_battery_opt">Wie wirkt sich die Akku-Optimierung auf das Widget aus?</string>
+    <string name="faq_a_battery_opt">Die Akku-Optimierung des Systems kann Hintergrundprozesse einschränken und das Laden von Bildern für Widgets verzögern. Für die beste Erfahrung setzen Sie die Akkunutzung von MovieFlix in den App-Einstellungen Ihres Geräts auf \'Uneingeschränkt\'.</string>
+    <string name="faq_q_widget_sync">Warum werden Änderungen nicht sofort im Widget angezeigt?</string>
+    <string name="faq_a_widget_sync">Android begrenzt die Aktualisierungshäufigkeit von Widgets, um den Akku zu schonen. Sie können auf das Aktualisieren-Symbol oben rechts im Widget tippen. Zudem führt das Widget alle 6 Stunden eine automatische Hintergrundsynchronisierung durch.</string>
+
+    <string name="faq_header_notifications">Benachrichtigungen</string>
+    <string name="faq_q_notification_not_shown">Warum wird die Benachrichtigung nicht angezeigt?</string>
+    <string name="faq_a_notification_not_shown">Stellen Sie sicher, dass die Benachrichtigungsberechtigungen in den Geräteeinstellungen erteilt sind. Überprüfen Sie auch, ob die App von der Akku-Optimierung ausgenommen ist.</string>
+    <string name="faq_q_schedule_reminders">Wie plane ich Erinnerungen?</string>
+    <string name="faq_a_schedule_reminders">Wählen Sie auf einem Film- oder Serien-Detailbildschirm das Benachrichtigungssymbol oder die Optionen, um eine Erinnerung für Datum und Uhrzeit zu planen.</string>
+
+    <string name="faq_header_library">Bibliothek &amp; Organisation</string>
+    <string name="faq_q_what_is_watchlist">Was ist die Watchlist?</string>
+    <string name="faq_a_what_is_watchlist">Ein eigener Bereich zum Speichern von Filmen und Serien, die Sie später ansehen möchten.</string>
+    <string name="faq_q_what_is_favorites">Was sind Favoriten?</string>
+    <string name="faq_a_what_is_favorites">Ein Ort, an dem Sie alle Ihre Lieblingsfilme und -serien an einem zentralen Ort aufbewahren.</string>
+    <string name="faq_q_what_are_lists">Was sind Listen?</string>
+    <string name="faq_a_what_are_lists">Ordner, die Ihnen helfen, Ihre Medien zu organisieren und zu kategorisieren.</string>
+    <string name="faq_q_what_are_collections">Was sind Sammlungen?</string>
+    <string name="faq_a_what_are_collections">Ordner in Ihrer Watchlist und Ihren Favoriten, um Ihre Bibliothek übersichtlich zu halten.</string>
+    <string name="faq_q_pinning_lists">Wie funktioniert das Anheften von Listen?</string>
+    <string name="faq_a_pinning_lists">Sie können jede Liste an Ihre Favoriten oder Watchlist anheften, um schneller darauf zuzugreifen. In diesen Tabs erstellte Listen werden automatisch angeheftet.</string>
+    <string name="faq_q_hold_poster">Poster gedrückt halten für Schnellauswahl</string>
+    <string name="faq_a_hold_poster">Durch langes Drücken auf ein Film- oder Serienposter in Ihren Favoriten oder Ihrer Watchlist können Sie es schnell teilen, entfernen oder einer Liste hinzufügen.</string>
+    <string name="faq_q_change_posters">Poster &amp; Banner ändern</string>
+    <string name="faq_a_change_posters">Sie können das Poster oder Banner jedes Films und jeder Serie mit offiziellen Bildern oder Bildern aus Ihrer Galerie anpassen. Drücken Sie einfach lange auf ein Poster und wählen Sie \'Poster ändern\' oder \'Banner ändern\'.</string>
+    <string name="faq_q_media_gallery">Was ist die Mediengalerie?</string>
+    <string name="faq_a_media_gallery">Auf der Detailseite des Films können Sie Lieblingsszenen oder Fan-Art speichern. Dies wird nur für Ihre Lieblingsmedien freigeschaltet.</string>
+
+    <string name="faq_header_series">Serien-Tracking</string>
+    <string name="faq_q_tracking_feature">Was ist die Tracking-Funktion?</string>
+    <string name="faq_a_tracking_feature">Sie hilft Ihnen, den Fortschritt gesehener Folgen einer Serie zu verfolgen. Sie können das Tracking auf der Detailseite unter \'Weitere Optionen\' starten.</string>
+    <string name="faq_q_customize_tracking_banners">Tracking-Banner anpassen</string>
+    <string name="faq_a_customize_tracking_banners">Drücken Sie im Tracking-Tab lange auf ein Serienbanner, um das Aussehen mit offiziellen Bildern oder Galeriebildern anzupassen.</string>
+
+    <string name="faq_header_backup">App-Daten &amp; Sicherung</string>
+    <string name="faq_q_backup_data">Wie sichere ich Daten?</string>
+    <string name="faq_a_backup_data">Gehen Sie zu Einstellungen &gt; Sicherung, um Ihre Daten als Datei zu exportieren. Sie können diese Datei später importieren, um Ihre Bibliothek wiederherzustellen.</string>
 </resources>

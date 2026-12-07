@@ -269,4 +269,47 @@
     <string name="lbl_collection_desc">Enregistrez vos scènes préférées ou vos fan arts depuis la galerie</string>
     <string name="btn_remove_from_watchlist">Retirer de la liste de lecture</string>
     <string name="btn_remove_from_favorites">Retirer des favoris</string>
+
+    <!-- FAQ Section -->
+    <string name="faq_header_widget">Configuration et problèmes du widget</string>
+    <string name="faq_q_add_widget">Comment ajouter le widget ?</string>
+    <string name="faq_a_add_widget">Maintenez un appui long sur un espace vide de votre écran d\'accueil, sélectionnez \'Widgets\', cherchez MovieFlix et placez le widget \'À suivre\'.</string>
+    <string name="faq_q_battery_opt">Comment l\'optimisation de la batterie affecte-t-elle le widget ?</string>
+    <string name="faq_a_battery_opt">L\'optimisation de la batterie peut restreindre les processus en arrière-plan et retarder les images. Définissez l\'utilisation de la batterie de MovieFlix sur \'Non restreint\' dans les paramètres de votre appareil.</string>
+    <string name="faq_q_widget_sync">Pourquoi les changements récents n\'apparaissent-ils pas immédiatement sur le widget ?</string>
+    <string name="faq_a_widget_sync">Android limite la fréquence de rafraîchissement des widgets. Vous pouvez appuyer sur l\'icône de rafraîchissement en haut à droite du widget. De plus, une synchronisation automatique a lieu toutes les 6 heures.</string>
+
+    <string name="faq_header_notifications">Notifications</string>
+    <string name="faq_q_notification_not_shown">Pourquoi la notification ne s\'affiche-t-elle pas ?</string>
+    <string name="faq_a_notification_not_shown">Assurez-vous que les autorisations de notification sont accordées et que l\'application est exclue de l\'optimisation de la batterie.</string>
+    <string name="faq_q_schedule_reminders">Comment planifier des rappels de visionnage ?</string>
+    <string name="faq_a_schedule_reminders">Sur l\'écran de détails d\'un film ou d\'une série, choisissez l\'icône de notification ou les options pour planifier un rappel.</string>
+
+    <string name="faq_header_library">Bibliothèque et organisation</string>
+    <string name="faq_q_what_is_watchlist">Qu\'est-ce que la Liste à voir ?</string>
+    <string name="faq_a_what_is_watchlist">Un espace dédié pour enregistrer les films et séries que vous souhaitez regarder plus tard.</string>
+    <string name="faq_q_what_is_favorites">Que sont les Favoris ?</string>
+    <string name="faq_a_what_is_favorites">Un endroit pour conserver tous vos films et séries préférés au même endroit.</string>
+    <string name="faq_q_what_are_lists">Que sont les Listes ?</string>
+    <string name="faq_a_what_are_lists">Des dossiers conçus pour vous aider à organiser et catégoriser vos médias.</string>
+    <string name="faq_q_what_are_collections">Que sont les Collections ?</string>
+    <string name="faq_a_what_are_collections">Des dossiers dans votre Liste à voir et vos Favoris pour garder votre bibliothèque organisée.</string>
+    <string name="faq_q_pinning_lists">Comment fonctionne l\'épinglage de listes ?</string>
+    <string name="faq_a_pinning_lists">Vous pouvez épingler n\'importe quelle liste dans vos Favoris ou Liste à voir pour un accès plus rapide.</string>
+    <string name="faq_q_hold_poster">Maintenir l\'affiche pour des options rapides</string>
+    <string name="faq_a_hold_poster">En maintenant un appui long sur une affiche dans vos Favoris ou Liste à voir, vous pouvez rapidement la partager, la supprimer ou l\'ajouter à une liste.</string>
+    <string name="faq_q_change_posters">Changer les affiches et bannières</string>
+    <string name="faq_a_change_posters">Vous pouvez personnaliser l\'affiche ou la bannière de n\'importe quel film ou série. Maintenez un appui long sur une affiche et sélectionnez \'Changer l\'affiche\' ou \'Changer la bannière\'.</string>
+    <string name="faq_q_media_gallery">Qu\'est-ce que la Galerie multimédia ?</string>
+    <string name="faq_a_media_gallery">Située sur l\'écran de détails du film, cette fonctionnalité vous permet d\'enregistrer vos scènes préférées ou fan arts. Débloquée uniquement pour vos titres préférés.</string>
+
+    <string name="faq_header_series">Suivi de séries</string>
+    <string name="faq_q_tracking_feature">Qu\'est-ce que la fonction de suivi ?</string>
+    <string name="faq_a_tracking_feature">Elle vous aide à suivre la progression des épisodes vus d\'une série. Vous pouvez lancer le suivi depuis l\'écran de détails sous \'Plus d\'options\'.</string>
+    <string name="faq_q_customize_tracking_banners">Personnaliser les bannières de suivi</string>
+    <string name="faq_a_customize_tracking_banners">Dans l\'onglet Suivi, maintenez un appui long sur une bannière de série pour personnaliser son apparence avec des images officielles ou de votre galerie.</string>
+
+    <string name="faq_header_backup">Données de l\'application et sauvegarde</string>
+    <string name="faq_q_backup_data">Comment sauvegarder les données ?</string>
+    <string name="faq_a_backup_data">Allez dans Paramètres &gt; Sauvegarde pour exporter vos données sous forme de fichier. Vous pourrez l\'importer plus tard pour restaurer toute votre bibliothèque.</string>
 </resources>
