@@ -2,9 +2,9 @@
     <string name="app_name">MovieFlix</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Bonjour fragment vide</string>
-    <string name="app_terms">En continuant, vous confirmez être âgé de plus de 18 ans et accepter la Politique de confidentialité et les Conditions d\'utilisation</string>
+    <string name="app_terms">En continuant, vous confirmez avoir plus de 18 ans et accepter la Politique de confidentialité et les Conditions d\'utilisation</string>
     <string name="personal_note">Note personnelle 📍</string>
-    <string name="click_to_add_your_personal_note">Cliquer pour ajouter votre note personnelle</string>
+    <string name="click_to_add_your_personal_note">Appuyez pour ajouter votre note personnelle</string>
     <string name="enter_your_note">Saisissez votre note…</string>
     <string name="delete_personal_note">Supprimer la note personnelle</string>
     <string name="watch_provider_logo">Logo du fournisseur de streaming</string>
@@ -24,10 +24,10 @@
     <string name="anime_series">Séries d\'animation</string>
     <string name="netflix_shows">Séries Netflix</string>
     <string name="upcoming_movies">Prochains films</string>
-    <string name="whats_trending">Quoi de tendance ?</string>
+    <string name="whats_trending">Tendances</string>
     <string name="amazon_prime_shows">Séries Amazon Prime</string>
     <string name="now_playing_movies">Films à l\'affiche</string>
-    <string name="continue_watching">Continuer la lecture</string>
+    <string name="continue_watching">Continuer le visionnage</string>
     <string name="genre_action">Action</string>
     <string name="genre_adventure">Aventure</string>
     <string name="genre_animation">Animation</string>
@@ -55,14 +55,14 @@
     <string name="french">Français</string>
     <string name="german">Allemand</string>
     <string name="learn_how_to_use">Apprendre à utiliser l\'application</string>
-    <string name="app_suggestion">Plus d\'applications que vous pourriez aimer</string>
+    <string name="app_suggestion">D\'autres applications qui pourraient vous plaire</string>
     <string name="about_me">À propos de moi</string>
-    <string name="donation">Vos dons aident à garder l\'application gratuite pour les autres utilisateurs</string>
+    <string name="donation">Vos dons aident à maintenir l\'application gratuite pour les autres utilisateurs</string>
     <string name="source_code">Code source</string>
 
     <!-- More Apps -->
     <string name="quotes_app_title">Quotes.app</string>
-    <string name="quotes_app_description">Une application de citations minimaliste, open-source et sans publicité, dotée de cartes à glisser comme sur Tinder, pour apporter positivité et gratitude dans votre vie.</string>
+    <string name="quotes_app_description">Une application de citations minimaliste, open source et sans publicité, avec des cartes à balayer façon Tinder, pour apporter de la positivité et de la gratitude dans votre quotidien.</string>
 
     <!-- About Me -->
     <string name="portfolio">Portfolio</string>
@@ -71,7 +71,7 @@
     <string name="discord">Discord</string>
     <string name="linkedin">LinkedIn</string>
     <string name="youtube">YouTube</string>
-    <string name="linktree">Linktree</string>
+    <string name="linktree">LinkTree</string>
 
     <!-- Donation -->
     <string name="buy_me_a_coffee">Offrez-moi un café</string>
@@ -81,8 +81,8 @@
     <string name="backup_restore">Sauvegarde et restauration</string>
     <string name="export_library">Exporter la bibliothèque</string>
     <string name="import_library">Importer la bibliothèque</string>
-    <string name="export_desc">Enregistrez votre liste de suivi, vos favoris, vos données de suivi et votre collection dans un fichier ZIP.</string>
-    <string name="import_desc">Restaurez vos données et vos médias personnalisés à partir d\'un fichier de sauvegarde ZIP précédemment enregistré.</string>
+    <string name="export_desc">Enregistrez votre liste de lecture, vos favoris, vos données de suivi et votre collection dans un fichier ZIP.</string>
+    <string name="import_desc">Restaurez vos données et vos médias personnalisés à partir d\'un fichier de sauvegarde ZIP enregistré précédemment.</string>
 
     <!-- UI Components -->
     <string name="watch_now">Regarder maintenant</string>
@@ -91,31 +91,31 @@
     <string name="episodes">Épisodes</string>
     <string name="select_season">Sélectionner la saison</string>
     <string name="season_1">Saison 1</string>
-    <string name="cast">Casting</string>
-    <string name="more_like_this">Dans le même genre</string>
+    <string name="cast">Distribution</string>
+    <string name="more_like_this">Titres similaires</string>
     <string name="overview">Synopsis</string>
     <string name="previous">Précédent</string>
     <string name="next">Suivant</string>
-    <string name="known_for_acting">reconnu pour ses rôles</string>
+    <string name="known_for_acting">connu pour son jeu d\'acteur</string>
     <string name="biography">Biographie</string>
     <string name="birthday">Date de naissance :</string>
     <string name="birthplace">Lieu de naissance :</string>
     <string name="movies_and_shows">Films et séries</string>
-    <string name="fav_placeholder">Tous vos films favoris s\'affichent ici — essayez d\'en ajouter !</string>
+    <string name="fav_placeholder">Tous vos films favoris s\'afficheront ici — essayez d\'en ajouter !</string>
     <string name="favourites">Favoris</string>
     <string name="no_result_found">Aucun résultat trouvé</string>
-    <string name="trending_searches">Recherches tendances</string>
+    <string name="trending_searches">Recherches populaires</string>
     <string name="intro_subtitle">du divertissement sans fin pour tout le monde</string>
-    <string name="continue_btn">Continuer ></string>
+    <string name="continue_btn">Continuer &gt;</string>
     <string name="donation_title">Don</string>
     <string name="tracking_placeholder">Aucune série suivie pour le moment. Commencez à suivre vos séries préférées !</string>
     <string name="tracking">Suivi</string>
     <string name="no_series_found">Aucune série trouvée</string>
-    <string name="watchlist_placeholder">Tous vos films à voir plus tard s\'affichent hier — essayez d\'en ajouter !</string>
+    <string name="watchlist_placeholder">Tous vos films à voir plus tard s\'afficheront ici — essayez d\'en ajouter !</string>
     <string name="watch_list">Liste de lecture</string>
     <string name="coming_soon">Prochainement</string>
     <string name="no_custom_lists_yet">Aucune liste personnalisée pour l\'instant.</string>
-    <string name="made_by_shalen_mathew">Fait avec ❤️ par Shalen Mathew</string>
+    <string name="made_by_shalen_mathew">Créé avec ❤️ par Shalen Mathew</string>
     <string name="create_new_list">Créer une nouvelle liste</string>
     <string name="list_name">Nom de la liste</string>
     <string name="description_optional">Description (facultatif)</string>
@@ -128,7 +128,7 @@
     <string name="edit_list">Modifier la liste</string>
     <string name="save_changes">Enregistrer les modifications</string>
     <string name="msg_delete_list_title">Supprimer la liste ?</string>
-    <string name="msg_delete_list_message">Voulez-vous vraiment supprimer "%1$s" ? Cette action est irréversible.</string>
+    <string name="msg_delete_list_message">Voulez-vous vraiment supprimer \"%1$s\" ? Cette action est irréversible.</string>
     <string name="btn_delete">Supprimer</string>
     <string name="cancel">Annuler</string>
     <string name="finally_over">Ouf, enfin terminé !</string>
@@ -140,7 +140,7 @@
     <string name="schedule_reminder">Programmer un rappel</string>
     <string name="notify_me_to_watch_this_movie_later">Me notifier pour regarder ce film plus tard</string>
     <string name="track_series">Suivre la série</string>
-    <string name="track_series_subtitle">Mettre en cache tous les épisodes pour suivre vos épisodes en cours de visionnage</string>
+    <string name="track_series_subtitle">Mettre en cache tous les épisodes pour suivre les épisodes que vous regardez actuellement</string>
     <string name="add_to_list">Ajouter à la liste</string>
     <string name="new_collection">Nouvelle collection</string>
     <string name="items_count">%1$d éléments</string>
@@ -157,23 +157,23 @@
     <string name="label_theme_color" translatable="false">Theme Color:</string>
     <string name="widget_up_next_title" translatable="false">UP Next</string>
     <string name="widget_up_next_description" translatable="false">Track your next episodes and watch progress for your series.</string>
-    <string name="widget_trending_title" translatable="false">Tendances</string>
-    <string name="widget_trending_description" translatable="false">Découvrez les films et séries tendances actuels.</string>
-    <string name="widget_search_title" translatable="false">Recherche rapide</string>
-    <string name="widget_search_description" translatable="false">Recherchez rapidement des films, séries et animés.</string>
-    <string name="widget_search_hint" translatable="false">Rechercher des films, séries…</string>
+    <string name="widget_trending_title" translatable="false">Trending Now</string>
+    <string name="widget_trending_description" translatable="false">See what movies and shows are currently trending.</string>
+    <string name="widget_search_title" translatable="false">Quick Search</string>
+    <string name="widget_search_description" translatable="false">Quickly search for movies, TV shows, and anime.</string>
+    <string name="widget_search_hint" translatable="false">Search in MovieFlix</string>
     <string name="template_keep_it_simple" translatable="false">Keep It Simple</string>
     <string name="template_film_still" translatable="false">Old Polaroid</string>
     <string name="template_retro_drop" translatable="false">Retro Drop</string>
     <string name="template_editorial_poster" translatable="false">Editorial Poster</string>
     <string name="template_character_poster" translatable="false">Editorial Poster 2</string>
-    <string name="no_internet_connection">Pas de connexion Internet</string>
+    <string name="no_internet_connection">Aucune connexion Internet</string>
     <string name="open_settings">Ouvrir les paramètres</string>
     <string name="setting_item">Élément de paramètre</string>
     <string name="failed_to_load_actor_details">Échec du chargement des détails de l\'acteur</string>
     <string name="search_hint">Rechercher…</string>
     <string name="movie_name_placeholder">Nom du film</string>
-    <string name="genres_placeholder">Action • Explosif • Suspense • Palpitant • Aventure</string>
+    <string name="genres_placeholder">Action • Explosif • Captivant • Palpitant • Aventure</string>
     <string name="choose_a_new_banner">Choisir une nouvelle bannière</string>
     <string name="add_banner_from_gallery">Ajouter une bannière depuis la galerie</string>
     <string name="plus_create_new_list">+ Créer une nouvelle liste</string>
@@ -189,29 +189,29 @@
     <string name="msg_restore_failed">Échec de la restauration !</string>
     <string name="msg_restoring_background">Restauration de la bibliothèque en arrière-plan...</string>
     <string name="msg_unknown_category">Catégorie inconnue</string>
-    <string name="msg_no_cast_available">Aucune donnée de casting disponible</string>
+    <string name="msg_no_cast_available">Aucune donnée de distribution disponible</string>
     <string name="msg_no_crew_available">Aucune donnée d\'équipe technique disponible</string>
     <string name="msg_season_not_found_locally">Saison introuvable localement</string>
     <string name="msg_failed_fetch_series">Échec de la récupération des informations de la série</string>
     <string name="msg_failed_fetch_images">Échec de la récupération des images</string>
     <string name="lbl_episode_number">Épisode %1$d</string>
-    <string name="lbl_last_watched">Dernier visionnage : Saison %1$d ép \%2$d</string>
+    <string name="lbl_last_watched">Dernier visionnage : Saison %1$d ép %2$d</string>
     <string name="lbl_percent">%1$d%%</string>
     <string name="msg_finished_episodes">Vous venez de terminer les %1$d épisodes de %2$s.</string>
     <string name="btn_remove_watchlist">Retirer de la liste de lecture</string>
     <string name="btn_remove_favorites">Retirer des favoris</string>
     <string name="msg_no_recommendation">Aucune recommandation</string>
     <string name="lbl_season_number">Saison %1$d</string>
-    <string name="btn_remove_schedule">Supprimer la planification</string>
+    <string name="btn_remove_schedule">Supprimer la programmation</string>
     <string name="msg_notified_on">Vous serez notifié le %1$s</string>
-    <string name="btn_schedule_reminder">Planifier un rappel</string>
-    <string name="msg_schedule_reminder_desc">Recevez une notification pour regarder ce film plus tard</string>
+    <string name="btn_schedule_reminder">Programmer un rappel</string>
+    <string name="msg_schedule_reminder_desc">Recevez une notification pour regarder ce média plus tard</string>
     <string name="btn_untrack_series">Arrêter le suivi de la série</string>
     <string name="msg_untrack_series_desc">Arrêter le suivi et supprimer les épisodes mis en cache</string>
 
     <!-- Toast and Dialog Messages -->
     <string name="msg_series_removed_tracking">Série retirée du suivi</string>
-    <string name="msg_swap_seasons_tracking">Permuter les saisons dans la liste de suivi</string>
+    <string name="msg_swap_seasons_tracking">Inverser les saisons dans la liste de suivi</string>
     <string name="msg_removed_watchlist">Retiré de la liste de lecture</string>
     <string name="msg_added_watchlist">Ajouté à la liste de lecture</string>
     <string name="msg_removed_favorites">Retiré des favoris</string>
@@ -223,36 +223,36 @@
     <string name="msg_added_to_favorites">Film ajouté aux favoris</string>
     <string name="msg_removed_from_favorites">Film retiré des favoris</string>
     <string name="msg_no_info_available">Aucune information disponible</string>
-    <string name="msg_schedule_removed">Planification supprimée</string>
-    <string name="msg_tracking_started">Début du suivi de la série. Mise en cache des épisodes…</string>
+    <string name="msg_schedule_removed">Programmation supprimée</string>
+    <string name="msg_tracking_started">Démarrage du suivi de la série. Mise en cache des épisodes…</string>
     <string name="msg_series_untracked">Suivi de la série arrêté</string>
-    <string name="msg_notification_permission_required">L\'autorisation de notification est requise pour les rappels planifiés</string>
-    <string name="msg_allow_notifications_rationale">Autoriser les notifications pour recevoir des rappels pour les films planifiés</string>
-    <string name="msg_movie_data_not_loaded">Données du film non encore chargées. Veuillez réessayer.</string>
-    <string name="msg_scheduled_for">Planifié pour le %1$s. Vous recevrez une notification !</string>
+    <string name="msg_notification_permission_required">L\'autorisation de notification est requise pour les rappels programmés</string>
+    <string name="msg_allow_notifications_rationale">Autorisez les notifications pour recevoir des rappels concernant les films programmés</string>
+    <string name="msg_movie_data_not_loaded">Les données du film ne sont pas encore chargées. Veuillez réessayer.</string>
+    <string name="msg_scheduled_for">Programmé pour le %1$s. Vous recevrez une notification !</string>
     <string name="error_name_empty">Le nom ne peut pas être vide</string>
     <string name="msg_syncing_episodes">Synchronisation des épisodes… veuillez patienter.</string>
     <string name="msg_no_seasons_available">Aucune saison disponible</string>
     <string name="msg_media_id_null">L\'identifiant du média est nul</string>
     <string name="msg_something_went_wrong">Un problème est survenu</string>
     <string name="msg_unknown_error">Erreur inconnue</string>
-    <string name="msg_episodes_count">%1$d épisodes</string>
+    <string name="msg_episodes_count">Épisodes %1$d</string>
     <string name="msg_no_biography">Aucune biographie disponible pour cette personne.</string>
-    <string name="msg_no_overview_episode">Aucun résumé disponible pour cet épisode.</string>
+    <string name="msg_no_overview_episode">Aucun synopsis disponible pour cet épisode.</string>
     <string name="msg_no_description">Aucune description disponible</string>
     <string name="msg_no_episodes">Aucun épisode</string>
     <string name="lbl_known_for">Connu pour %1$s</string>
     <string name="lbl_actor">Acteur</string>
-    <string name="lbl_cast_member">MEMBRE DU CASTING</string>
+    <string name="lbl_cast_member">MEMBRE DE LA DISTRIBUTION</string>
     <string name="btn_previous_season">Saison précédente</string>
     <string name="btn_next_season">Saison suivante</string>
     <string name="msg_stop_tracking_title">Arrêter le suivi de la série ?</string>
-    <string name="msg_stop_tracking_message">Cela retirera "%1$s" de votre bibliothèque et supprimera tous les épisodes mis en cache pour le visionnage hors ligne.</string>
+    <string name="msg_stop_tracking_message">Cela retirera \"%1$s\" de votre bibliothèque et supprimera tous les épisodes mis en cache pour le visionnage hors ligne.</string>
     <string name="btn_stop_tracking">Arrêter le suivi</string>
-    <string name="btn_keep_tracking">Continuer le suivi</string>
-    <string name="btn_pause_trailer">Mettre en pause la bande-annonce</string>
+    <string name="btn_keep_tracking">Conserver le suivi</string>
+    <string name="btn_pause_trailer">Mettre la bande-annonce en pause</string>
     <string name="btn_play_trailer">Lire la bande-annonce</string>
-    <string name="lbl_scheduled_on">Planifié le : %1$s \%2$s</string>
+    <string name="lbl_scheduled_on">Programmé le : %1$s %2$s</string>
 
     <!-- Poster Customization -->
     <string name="btn_change_movie_poster">Changer l\'affiche du film</string>
@@ -262,7 +262,7 @@
     <string name="msg_poster_updated">Affiche mise à jour !</string>
     <string name="btn_change_movie_banner">Changer la bannière du film</string>
     <string name="btn_change_show_banner">Changer la bannière de la série</string>
-    
+
     <!-- My Collection -->
     <string name="lbl_my_gallery">Galerie multimédia</string>
     <string name="lbl_add_to_gallery">Ajouter à la galerie</string>
@@ -271,45 +271,45 @@
     <string name="btn_remove_from_favorites">Retirer des favoris</string>
 
     <!-- FAQ Section -->
-    <string name="faq_header_widget">Configuration et problèmes du widget</string>
+    <string name="faq_header_widget">Configuration &amp; problèmes de widget</string>
     <string name="faq_q_add_widget">Comment ajouter le widget ?</string>
-    <string name="faq_a_add_widget">Maintenez un appui long sur un espace vide de votre écran d\'accueil, sélectionnez \'Widgets\', cherchez MovieFlix et placez le widget \'À suivre\'.</string>
-    <string name="faq_q_battery_opt">Comment l\'optimisation de la batterie affecte-t-elle le widget ?</string>
-    <string name="faq_a_battery_opt">L\'optimisation de la batterie peut restreindre les processus en arrière-plan et retarder les images. Définissez l\'utilisation de la batterie de MovieFlix sur \'Non restreint\' dans les paramètres de votre appareil.</string>
-    <string name="faq_q_widget_sync">Pourquoi les changements récents n\'apparaissent-ils pas immédiatement sur le widget ?</string>
-    <string name="faq_a_widget_sync">Android limite la fréquence de rafraîchissement des widgets. Vous pouvez appuyer sur l\'icône de rafraîchissement en haut à droite du widget. De plus, une synchronisation automatique a lieu toutes les 6 heures.</string>
+    <string name="faq_a_add_widget">Appuyez longuement sur un espace vide de l\'écran d\'accueil de votre appareil, sélectionnez \'Widgets\', trouvez MovieFlix et placez le widget \'UP Next\' sur votre écran.</string>
+    <string name="faq_q_battery_opt">Quel est l\'impact de l\'optimisation de la batterie sur le widget ?</string>
+    <string name="faq_a_battery_opt">L\'optimisation système de la batterie peut limiter les processus en arrière-plan et retarder le chargement des images des widgets. Pour une expérience optimale et une mise à jour fiable des affiches, définissez l\'utilisation de la batterie de MovieFlix sur \'Non restreinte\' ou \'Aucune restriction\' dans les paramètres d\'application de votre appareil.</string>
+    <string name="faq_q_widget_sync">Pourquoi les modifications récentes n\'apparaissent-elles pas immédiatement sur le widget ?</string>
+    <string name="faq_a_widget_sync">Android limite la fréquence d\'actualisation des widgets afin d\'économiser la batterie ; les mises à jour peuvent donc ne pas s\'afficher tout de suite. Vous pouvez appuyer sur l\'icône d\'actualisation en haut à droite du widget après quelques instants. De plus, le widget effectue automatiquement une synchronisation en arrière-plan toutes les 6 heures pour éviter toute donnée obsolète.</string>
 
     <string name="faq_header_notifications">Notifications</string>
     <string name="faq_q_notification_not_shown">Pourquoi la notification ne s\'affiche-t-elle pas ?</string>
-    <string name="faq_a_notification_not_shown">Assurez-vous que les autorisations de notification sont accordées et que l\'application est exclue de l\'optimisation de la batterie.</string>
-    <string name="faq_q_schedule_reminders">Comment planifier des rappels de visionnage ?</string>
-    <string name="faq_a_schedule_reminders">Sur l\'écran de détails d\'un film ou d\'une série, choisissez l\'icône de notification ou les options pour planifier un rappel.</string>
+    <string name="faq_a_notification_not_shown">Assurez-vous que les autorisations de notification sont accordées dans les paramètres de votre appareil. Vérifiez également que l\'application est exclue de l\'optimisation de la batterie, car les modes d\'économie d\'énergie stricts peuvent retarder ou bloquer les rappels programmés.</string>
+    <string name="faq_q_schedule_reminders">Comment programmer des rappels de visionnage ?</string>
+    <string name="faq_a_schedule_reminders">Sur l\'écran de détail de n\'importe quel film ou série, sélectionnez l\'icône ou les options de notification pour planifier un rappel à la date et à l\'heure auxquelles vous souhaitez regarder.</string>
 
-    <string name="faq_header_library">Bibliothèque et organisation</string>
-    <string name="faq_q_what_is_watchlist">Qu\'est-ce que la Liste à voir ?</string>
+    <string name="faq_header_library">Bibliothèque &amp; organisation</string>
+    <string name="faq_q_what_is_watchlist">Qu\'est-ce que la liste de lecture ?</string>
     <string name="faq_a_what_is_watchlist">Un espace dédié pour enregistrer les films et séries que vous souhaitez regarder plus tard.</string>
     <string name="faq_q_what_is_favorites">Que sont les Favoris ?</string>
     <string name="faq_a_what_is_favorites">Un endroit pour conserver tous vos films et séries préférés au même endroit.</string>
     <string name="faq_q_what_are_lists">Que sont les Listes ?</string>
-    <string name="faq_a_what_are_lists">Des dossiers conçus pour vous aider à organiser et catégoriser vos médias.</string>
+    <string name="faq_a_what_are_lists">Des dossiers conçus pour vous aider à organiser et classer vos contenus.</string>
     <string name="faq_q_what_are_collections">Que sont les Collections ?</string>
-    <string name="faq_a_what_are_collections">Des dossiers dans votre Liste à voir et vos Favoris pour garder votre bibliothèque organisée.</string>
-    <string name="faq_q_pinning_lists">Comment fonctionne l\'épinglage de listes ?</string>
-    <string name="faq_a_pinning_lists">Vous pouvez épingler n\'importe quelle liste dans vos Favoris ou Liste à voir pour un accès plus rapide.</string>
-    <string name="faq_q_hold_poster">Maintenir l\'affiche pour des options rapides</string>
-    <string name="faq_a_hold_poster">En maintenant un appui long sur une affiche dans vos Favoris ou Liste à voir, vous pouvez rapidement la partager, la supprimer ou l\'ajouter à une liste.</string>
-    <string name="faq_q_change_posters">Changer les affiches et bannières</string>
-    <string name="faq_a_change_posters">Vous pouvez personnaliser l\'affiche ou la bannière de n\'importe quel film ou série. Maintenez un appui long sur une affiche et sélectionnez \'Changer l\'affiche\' ou \'Changer la bannière\'.</string>
+    <string name="faq_a_what_are_collections">Des dossiers au sein de votre liste de lecture et de vos Favoris pour garder votre bibliothèque organisée à mesure qu\'elle s\'agrandit.</string>
+    <string name="faq_q_pinning_lists">Comment fonctionne l\'épinglage des listes ?</string>
+    <string name="faq_a_pinning_lists">Vous pouvez épingler n\'importe quelle liste dans vos Favoris ou votre liste de lecture pour un accès plus rapide. Les listes créées dans ces onglets sont épinglées automatiquement, mais vous pouvez aussi gérer les épingles manuellement depuis l\'onglet Listes.</string>
+    <string name="faq_q_hold_poster">Maintenir une affiche pour les options rapides</string>
+    <string name="faq_a_hold_poster">En appuyant longuement sur l\'affiche d\'un film ou d\'une série dans vos Favoris ou votre liste de lecture, vous pouvez rapidement le partager, le supprimer ou l\'ajouter à une liste.</string>
+    <string name="faq_q_change_posters">Modifier les affiches &amp; bannières</string>
+    <string name="faq_a_change_posters">Vous pouvez personnaliser l\'affiche ou la bannière de n\'importe quel film ou série avec des visuels officiels ou des images de la galerie de votre appareil, aussi bien dans votre liste de lecture que dans vos Favoris. Appuyez simplement longuement sur une affiche pour ouvrir les options et sélectionnez \'Modifier l\'affiche\' ou \'Modifier la bannière\'.</string>
     <string name="faq_q_media_gallery">Qu\'est-ce que la Galerie multimédia ?</string>
-    <string name="faq_a_media_gallery">Située sur l\'écran de détails du film, cette fonctionnalité vous permet d\'enregistrer vos scènes préférées ou fan arts. Débloquée uniquement pour vos titres préférés.</string>
+    <string name="faq_a_media_gallery">Située sur l\'écran de détail du film, cette fonctionnalité vous permet d\'enregistrer vos scènes préférées, des fan arts ou des médias personnels liés à ce titre. Elle n\'est débloquée que pour vos titres favoris.</string>
 
     <string name="faq_header_series">Suivi de séries</string>
-    <string name="faq_q_tracking_feature">Qu\'est-ce que la fonction de suivi ?</string>
-    <string name="faq_a_tracking_feature">Elle vous aide à suivre la progression des épisodes vus d\'une série. Vous pouvez lancer le suivi depuis l\'écran de détails sous \'Plus d\'options\'.</string>
+    <string name="faq_q_tracking_feature">En quoi consiste la fonction de suivi ?</string>
+    <string name="faq_a_tracking_feature">Elle vous aide à suivre votre progression sur les épisodes vus d\'une série que vous suivez. Vous pouvez lancer le suivi depuis l\'écran de détail sous \'Plus d\'options\'. Une fois le suivi activé, utilisez l\'onglet Suivi pour marquer les épisodes comme vus.</string>
     <string name="faq_q_customize_tracking_banners">Personnaliser les bannières de suivi</string>
-    <string name="faq_a_customize_tracking_banners">Dans l\'onglet Suivi, maintenez un appui long sur une bannière de série pour personnaliser son apparence avec des images officielles ou de votre galerie.</string>
+    <string name="faq_a_customize_tracking_banners">Dans l\'onglet Suivi, maintenez un appui long sur une bannière de série pour personnaliser son apparence avec des visuels officiels ou des images de votre galerie.</string>
 
-    <string name="faq_header_backup">Données de l\'application et sauvegarde</string>
+    <string name="faq_header_backup">Données de l\'application &amp; sauvegarde</string>
     <string name="faq_q_backup_data">Comment sauvegarder les données ?</string>
-    <string name="faq_a_backup_data">Allez dans Paramètres &gt; Sauvegarde pour exporter vos données sous forme de fichier. Vous pourrez l\'importer plus tard pour restaurer toute votre bibliothèque.</string>
+    <string name="faq_a_backup_data">Allez dans Paramètres &gt; Sauvegarde pour exporter vos données sous forme de fichier. Vous pourrez importer ce fichier plus tard pour restaurer l\'intégralité de votre bibliothèque.</string>
 </resources>
